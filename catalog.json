@@ -1,0 +1,75 @@
+{
+  "formatVersion": 1,
+  "regions": [
+    {
+      "id": "dubai",
+      "name": "Dubai",
+      "version": "2026.06.10",
+      "snapshot": "2026-06-10T20:37:15Z",
+      "bbox": [
+        55.26,
+        25.18,
+        55.3,
+        25.21
+      ],
+      "polygon": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              55.26,
+              25.18
+            ],
+            [
+              55.3,
+              25.18
+            ],
+            [
+              55.3,
+              25.21
+            ],
+            [
+              55.26,
+              25.21
+            ],
+            [
+              55.26,
+              25.18
+            ]
+          ]
+        ]
+      },
+      "artifacts": {
+        "basemap": {
+          "file": "basemap.pmtiles",
+          "version": "2026.06.10",
+          "size": 472766,
+          "sha256": "23d1cb4e321df9bc6ced486a229176b87bb8ec196abaced48b44805bd9bb854e",
+          "urlPath": "regions/dubai/2026.06.10/basemap.pmtiles"
+        },
+        "routing": {
+          "file": "valhalla-tiles.tar",
+          "version": "2026.06.10",
+          "size": 1648640,
+          "sha256": "bf10cbc5cbf470868a954efed9b5c8f7f7144601cba1cb3b9b7943486f7923a9",
+          "urlPath": "regions/dubai/2026.06.10/valhalla-tiles.tar"
+        },
+        "matchingGraph": {
+          "file": "matching-graph.sqlite",
+          "version": "2026.06.10",
+          "size": 2478080,
+          "sha256": "fd5b619d231fbe9673b0b5805951a8a87a851ca65665cc265e62dfab979f5945",
+          "urlPath": "regions/dubai/2026.06.10/matching-graph.sqlite"
+        },
+        "search": {
+          "file": "search.sqlite",
+          "version": "2026.06.10",
+          "size": 233472,
+          "sha256": "0e2ca92fa0e2c0383648e5bb79adc7af92a963141a79bf3c3486bf2afd364b0c",
+          "urlPath": "regions/dubai/2026.06.10/search.sqlite"
+        }
+      }
+    }
+  ],
+  "generatedAt": "2026-06-11T03:43:01Z"
+}
